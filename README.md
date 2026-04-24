@@ -51,3 +51,10 @@ python run.py
 ```
 
 In production-like internal network use, leave frontend secrets out of `.env`. API keys and tokens belong only in `backend/.env`.
+
+
+저장소: https://github.com/daehan2yang/S1-SC
+브랜치: master
+커밋: 8550351 Initialize S1-SC work portal
+상태: 로컬 master가 origin/master를 정상 추적 중입니다.
+실제 .env, node_modules, dist, .venv, 로그 파일은 제외된 상태로 올라갔습니다.
