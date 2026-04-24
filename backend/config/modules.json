@@ -1,0 +1,26 @@
+[
+  {
+    "id": "fdc",
+    "label": "FDC",
+    "path": "/fdc",
+    "icon": "gauge",
+    "enabled": true,
+    "description": "FDC 업무 현황과 향후 기능을 위한 공간입니다."
+  },
+  {
+    "id": "lafael",
+    "label": "Lafael",
+    "path": "/lafael",
+    "icon": "activity",
+    "enabled": true,
+    "description": "Lafael 관련 업무 기능을 확장할 수 있는 공간입니다."
+  },
+  {
+    "id": "audit",
+    "label": "Audit",
+    "path": "/audit",
+    "icon": "clipboard-check",
+    "enabled": true,
+    "description": "Audit 점검과 기록 관리 기능을 위한 공간입니다."
+  }
+]
